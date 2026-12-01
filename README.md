@@ -49,7 +49,6 @@ Descargar la base Stata utilizada en el estudio (`20250808_encavi_data.dta`). Lo
 
 Estudio transversal y asociativo. Los modelos no incorporaron ponderaciones ni el diseño muestral complejo y no se realizó validación predictiva externa ni una partición entrenamiento/prueba. No constituyen herramientas de diagnóstico clínico.
 
-La copia del notebook conserva las salidas originales; se adaptó únicamente la ruta de lectura de datos y se corrigió el rango etario en una celda de texto para que coincida con el filtro implementado. La ejecución completa con la base original debe verificarse antes de la entrega. Las versiones originales de las bibliotecas no fueron registradas; las dependencias no están fijadas a versiones específicas.
 
 ## Autoría
 
